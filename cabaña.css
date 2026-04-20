@@ -1,0 +1,20 @@
+body {
+  background-color: black;
+}
+
+h2 {
+  color: rgb(252, 252, 252);
+}
+
+img {
+  width: 800px;
+}
+
+p {
+  color: white;
+}
+
+a {
+  font-size: 25px;
+  color: red;
+}

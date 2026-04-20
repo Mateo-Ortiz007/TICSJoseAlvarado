@@ -1,0 +1,21 @@
+body {
+  background-color: black;
+}
+
+h2 {
+  color: white;
+}
+
+p {
+  color: white;
+  font-size: 25px;
+}
+
+h1 {
+  color: rgb(129, 12, 12);
+}
+
+a {
+  color: red;
+  font-size: 25px;
+}
